@@ -7,9 +7,7 @@ import {
   type SyncReposOptions,
 } from "../src/index.js";
 
-void SyncCoordinator;
-void SyncWorkflow;
-void WorkspaceProxy;
+export { SyncCoordinator, SyncWorkflow, WorkspaceProxy };
 
 syncRepos({
   github: "elithrar/project",
@@ -64,4 +62,4 @@ syncRepos({
 
 // @ts-expect-error Repository constructors are intentionally not part of the public API.
 import { github } from "../src/index.js";
-void github;
+export { github };
