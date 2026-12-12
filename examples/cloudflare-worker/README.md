@@ -87,6 +87,10 @@ Use the same webhook secret in GitHub and the Worker.
 
 ## Deploy
 
+Keep the `computerd` image tag in `Dockerfile` aligned with the `@cloudflare/computer` version in the root `package.json`.
+
+Wrangler warns about legacy container scheduling because `SyncCoordinator` uses `LegacyContainerBackend`. The warning does not block deployment. [Migrating to Durable Object scheduling](https://developers.cloudflare.com/containers/guides/migrate-to-durable-object-scheduling-policy/) requires updating the backend and replacing the container application.
+
 ```sh
 pnpm deploy:example
 ```
