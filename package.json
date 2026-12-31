@@ -1,6 +1,6 @@
 {
   "name": "artifacts-sync",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Event-driven Git synchronization between GitHub or Cursor Origin and Cloudflare Artifacts",
   "license": "Apache-2.0",
   "repository": {
@@ -37,10 +37,10 @@
     "types:example": "wrangler types --include-runtime false --config examples/cloudflare-worker/wrangler.jsonc examples/cloudflare-worker/worker-configuration.d.ts"
   },
   "dependencies": {
-    "@cloudflare/computer": "0.11.5",
+    "@cloudflare/computer": "0.11.6",
     "@platformatic/vfs": "^0.5.0",
     "cursor-origin-webhooks": "0.2.1",
-    "isomorphic-git": "1.45.7",
+    "isomorphic-git": "1.47.2",
     "zod": "4.6.7"
   },
   "devDependencies": {
